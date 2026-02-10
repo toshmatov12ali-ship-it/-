@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Math Solver — Решение математических задач</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="container">
+    <h1>Math Solver</h1>
+    <p class="subtitle">Сайт для решения математических задач</p>
+
+    <section class="card">
+      <h2>Арифметический калькулятор</h2>
+      <form id="calc-form" class="form-row">
+        <input id="num-a" type="number" step="any" placeholder="Первое число" required />
+        <select id="operator" aria-label="Операция">
+          <option value="+">+</option>
+          <option value="-">−</option>
+          <option value="*">×</option>
+          <option value="/">÷</option>
+          <option value="^">^</option>
+        </select>
+        <input id="num-b" type="number" step="any" placeholder="Второе число" required />
+        <button type="submit">Вычислить</button>
+      </form>
+      <p class="result" id="calc-result">Результат: —</p>
+    </section>
+
+    <section class="card">
+      <h2>Квадратное уравнение</h2>
+      <p>Решение уравнения вида: <strong>ax² + bx + c = 0</strong></p>
+      <form id="quad-form" class="form-grid">
+        <label>a <input id="coef-a" type="number" step="any" required /></label>
+        <label>b <input id="coef-b" type="number" step="any" required /></label>
+        <label>c <input id="coef-c" type="number" step="any" required /></label>
+        <button type="submit">Решить уравнение</button>
+      </form>
+      <p class="result" id="quad-result">Корни: —</p>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
